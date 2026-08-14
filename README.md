@@ -1,5 +1,7 @@
 # NORDEN-II
 
+☕ **[Support my work on Buy Me a Coffee](https://buymeacoffee.com/VANGUARDC4)**
+
 NORDEN II is an advanced air-to-ground mission-planning system designed to help virtual pilots turn an aircraft and a collection of weapons into a complete, practical strike plan. Built initially around War Thunder, NORDEN II combines aircraft data, weapon capabilities, mission requirements, target information, and attack geometry in one connected planning environment. Instead of simply choosing the largest bomb or longest-range missile, pilots can examine whether a weapon is appropriate for the target, aircraft, release altitude, speed, distance, and intended attack profile.
 
 The Loadout Manager allows pilots to select an aircraft, view its available stations, and build realistic custom weapon configurations using a searchable library of bombs, missiles, rockets, fuel tanks, and other stores. Aircraft and weapons can be displayed as detailed 3D models, while saved loadout slots and import-and-export tools make it possible to prepare configurations before a mission and share them with other Vanguard C4 applications. NORDEN II also includes aircraft performance information and the Capability Performance Rating, which helps compare aircraft by speed, climb, acceleration, maneuverability, firepower, and ordnance capacity.
