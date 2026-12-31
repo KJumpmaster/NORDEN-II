@@ -1,6 +1,6 @@
 # NORDEN-II
 
-☕ **[Support my work on Buy Me a Coffee](https://buymeacoffee.com/VANGUARDC4)**
+
 
 NORDEN II is an advanced air-to-ground mission-planning system designed to help virtual pilots turn an aircraft and a collection of weapons into a complete, practical strike plan. Built initially around War Thunder, NORDEN II combines aircraft data, weapon capabilities, mission requirements, target information, and attack geometry in one connected planning environment. Instead of simply choosing the largest bomb or longest-range missile, pilots can examine whether a weapon is appropriate for the target, aircraft, release altitude, speed, distance, and intended attack profile.
 
